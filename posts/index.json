@@ -22,7 +22,7 @@
   },
   {
     "slug": "embedded-pentest-tools-by-protocol",
-    "title": "Embedded & Automotive Pentest Tools by Protocol",
+    "title": "Embedded Pentest Tools",
     "date": "2026-12-02",
     "excerpt": "A reference list of hardware, automotive, wireless, network and ICS security tools, grouped by protocol (JTAG/SWD, UART/SPI/I2C, CAN/UDS/DoIP, BLE, Sub-GHz, Modbus and more), with a one-line description of each.",
     "published": true
