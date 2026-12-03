@@ -54,7 +54,10 @@ function renderMarkdown(md){
     if (/^#{1,4}\s+/.test(line)) {
       const level = Math.min(line.match(/^#+/)[0].length + 1, 4);
       const text = line.replace(/^#{1,4}\s+/, '');
-      html += `<h${level} id="${slugify(text)}">${inlineMd(text)}</h${level}>`;
+      const num = text.match(/^(\d+(?:\.\d+)*\.?)\s+(.*)$/);
+      html += num
+        ? `<h${level} id="${slugify(text)}" class="numbered"><span class="sec-num">${num[1].replace(/\.$/, '')}</span>${inlineMd(num[2])}</h${level}>`
+        : `<h${level} id="${slugify(text)}">${inlineMd(text)}</h${level}>`;
       i++; continue;
     }
 

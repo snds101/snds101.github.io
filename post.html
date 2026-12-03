@@ -57,9 +57,26 @@
   article .table-wrap{overflow-x:auto;margin:0 0 20px;}
   article table{width:100%;border-collapse:collapse;font-size:14px;}
   article th, article td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top;}
-  article th{background:var(--bg-panel);color:var(--text);}
+  article th{background:color-mix(in srgb, var(--accent-2) 14%, var(--bg-panel));color:var(--accent-2);}
   article td{color:var(--text-dim);}
-  article td:first-child{color:var(--text);}
+  article td:first-child{color:var(--text);font-weight:600;}
+  article tbody tr:hover td{background:color-mix(in srgb, var(--accent) 6%, transparent);}
+
+  /* numbered section headings (category = h3, protocol = h4) */
+  article h3.numbered{
+    color:var(--accent);
+    margin-top:48px;padding:10px 14px;
+    border-left:4px solid var(--accent);border-radius:6px;
+    background:color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+  article h4.numbered{color:var(--accent-2);margin-top:28px;}
+  article .sec-num{
+    display:inline-block;min-width:2.2em;margin-right:10px;padding:1px 8px;
+    border-radius:999px;font-size:.8em;text-align:center;font-variant-numeric:tabular-nums;
+    color:var(--bg);background:var(--accent);
+  }
+  article h4.numbered .sec-num{background:var(--accent-2);}
+  article ol li::marker{color:var(--accent);font-weight:700;}
   article li{margin-bottom:6px;}
   article code{
     background:var(--bg-panel);
