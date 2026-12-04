@@ -18,7 +18,7 @@
     "title": "Bluetooth Low Energy Fundamentals, Through a Pentester's Eyes",
     "date": "2026-10-25",
     "excerpt": "A layer-by-layer tour of BLE (advertising, addresses, connections, GATT, pairing and sniffing) with what to look for at each step during a security assessment.",
-    "published": true
+    "published": false
   },
   {
     "slug": "embedded-pentest-tools-by-protocol",
